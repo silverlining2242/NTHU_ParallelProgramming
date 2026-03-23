@@ -1,0 +1,7 @@
+module use --append /opt/modulefiles
+module use --append /opt/intel/oneapi/modulefiles
+module load ucx
+module load openmpi
+module load nvtx
+module load nsys
+

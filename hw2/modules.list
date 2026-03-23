@@ -1,0 +1,11 @@
+module use --append /etc/environment-modules/modules
+module use --append /usr/share/modules/versions
+module use --append /usr/share/modules/$MODULE_VERSION/modulefiles
+module use --append /usr/share/modules/modulefiles
+module use --append /opt/modulefiles
+module use --append /opt/software/intel/oneapi/modulefiles
+module load ucx
+module load openmpi
+module load nvtx
+module load nsys
+
